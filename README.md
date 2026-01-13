@@ -1,0 +1,2 @@
+# Generative_AI
+NLP , LLM , DIFFUSION MODEL , RAG SETUP
